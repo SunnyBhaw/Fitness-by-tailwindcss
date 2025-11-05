@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@font-face {
+    font-family: 'Miama';
+    src: url('./fonts/Miama.otf') format('opentype');
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: rgba(0, 0, 0, 1);
+}
+.header{
+    padding: 60px 10px 0px;
+}
+.logo h1{
+    color: rgba(230, 83, 60, 1);
+    font-family: Inter;
+}
+.nav_links{
+    border-color: rgba(255, 255, 255, 0.485);
+    padding: 3px;
+}
+.nav_links li{
+    padding: 8px 20px 8px 20px;
+}
+.nav_links li:hover{
+    background: rgba(230, 83, 60, 1);
+}
+.nav_links li a{
+    font-family: Inter;
+    color: rgba(255, 255, 255, 1);
+}
+.header_banner{
+    padding: 0px 10px;
+}
+.banner_left h2{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    line-height: 50px;
+    padding-bottom: 25px;
+}
+.banner_left h2 span{
+    font-family: Miama;
+}
+.banner_left p{
+    color: rgba(255, 255, 255, 0.5);
+    padding-bottom: 25px;
+}
+.primary_btn{
+    background-color: rgba(230, 83, 60, 1);
+    padding: 16px 40px 16px 40px;
+}
+.buttons{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+}
+.secondary_btn{
+    border-color: rgba(255, 255, 255, 1);
+    padding: 16px 40px 16px 40px;
+}
+.layer_right{
+    background: rgba(255, 255, 255, 0.1);
+    font-family: Inter;
+    padding-left: 25px;
+    left: 160px;
+    top: 160px;
+}
+.layer_right h3, .layer_left h3{
+    color: rgba(255, 255, 255, 1);
+}
+.layer_right p, .layer_left p{
+    color: rgba(255, 255, 255, 0.65);
+}
+.layer_left{
+    background: rgba(255, 255, 255, 0.1);
+    font-family: Inter;
+    left: -90px;
+    bottom: 65px;
+}
+.circle{
+    background: rgba(230, 83, 60, 1);
+}
+.habits{
+    padding: 50px 0px 50px 0px;
+    margin: auto;
+}
+.habits h1{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    padding-bottom: 15px;
+}
+.habits p{
+    color: rgba(255, 255, 255, 0.5);
+    font-family: Inter;
+    letter-spacing: 0.3px;
+}
+.habits_item h4{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+}
+.habits_item p{
+    color: rgba(255, 255, 255, 0.5);
+    font-family: Inter;
+    letter-spacing: 0.3px;
+}
+.trainings{
+    padding: 0px 10px;
+    margin: auto;
+}
+.trainings h1{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    padding-bottom: 15px;
+}
+.trainings p{
+    color: rgba(255, 255, 255, 0.5);
+    font-family: Inter;
+    letter-spacing: 0.3px;
+}
+.trainings_list{
+    padding: 10px;
+}
+.trainings_list img{
+    padding: 5px;
+}
+.team{
+    padding: 50px 10px;
+    margin: auto;
+}
+.team h1{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    padding-bottom: 15px;
+}
+.team p{
+    color: rgba(255, 255, 255, 0.5);
+    font-family: Inter;
+    letter-spacing: 0.3px;
+}
+.team_list{
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+}
+.team_item h4{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+}
+.team_item p{
+    color: rgba(255, 255, 255, 0.5);
+    font-family: Inter;
+    letter-spacing: 0.3px;
+}
+footer{
+    background: rgba(255, 255, 255, 0.1);
+}
+.footer{
+    padding: 70px 10px;
+    margin: auto;
+}
+.footer_left h1{
+    color: rgba(230, 83, 60, 1);
+    font-family: Inter;
+    padding-bottom: 20px;
+}
+.footer_left p{
+    color: rgba(255, 255, 255, 0.5);
+    font-family: Inter;
+    letter-spacing: 0.3px;
+}
+.footer_right h2{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    padding-bottom: 30px;
+}
+.footer_right ul li a{
+    color: rgba(255, 255, 255, 0.5);
+}
+hr{
+    color: rgba(255, 255, 255, 0.1);
+}
+footer>p{
+    color: rgba(255, 255, 255, 0.5);
+    font-family: Inter;
+    letter-spacing: 0.3px;
+    padding: 25px;
+}
+
+
+@media(min-width: 640px) {
+    .header{
+        padding: 50px 10px;
+    }
+    .header_banner{
+        padding: 0px 30px;
+    }
+    .habits{
+        padding: 50px 90px;
+    }
+    .trainings{
+        padding: 50px 30px;
+    }
+    .team{
+        padding: 50px 30px;
+    }
+    .footer{
+        padding: 50px 30px;
+    }
+}
+@media(min-width: 320px) {
+    .header{
+        padding: 30px 10px;
+    }
+    .layer_left{
+        left: 10px;
+    }
+    .layer_right{
+        left: 80px;
+    }
+    .habits{
+        padding: 50px 30px;
+    }
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Fitness Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="flex items-center flex-col w-full">
+        <div class="header flex justify-between items-center lg:w-5xl w-full">
+            <div class="logo">
+                <h1 class="text-4xl font-extrabold italic">Fitness</h1>
+            </div>
+            <nav class="hidden sm:block">
+                <ul class="nav_links flex border-1 lg:gap-6 sm:gap-0 rounded-full">
+                    <li class="hover:rounded-full"><a class="lg:text-lg sm:text-base font-normal" href="#">Home</a></li>
+                    <li class="hover:rounded-full"><a class="lg:text-lg sm:text-base font-normal" href="#">Service</a></li>
+                    <li class="hover:rounded-full"><a class="lg:text-lg sm:text-base font-normal" href="#">Contact</a></li>
+                    <li class="hover:rounded-full"><a class="lg:text-lg sm:text-base font-normal" href="#">About</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header_banner flex lg:flex-row flex-col lg:justify-between justify-center items-center lg:w-5xl w-full">
+            <div class="banner_left lg:w-[50%]">
+                <h2 class="sm:text-7xl text-4xl font-black">Get body in <span class="font-normal sm:text-9xl text-6xl">shape</span> & stay healthy</h2>
+                <p>A huge selection of health and fitness content, healthy recipes and transformation stories to help you get fit and stay fit!</p>
+                <div class="buttons flex sm:flex-row flex-col justify-start  gap-[10px] text-lg font-semibold">
+                    <button class="primary_btn rounded-full">Join Club Now!</button>
+                    <button class="secondary_btn rounded-full border-1">Download App</button>
+                </div>
+            </div>
+            <div class="banner_right relative">
+                <img src="./images/Images 2.png" alt="photo">
+                <div class="layer_right flex justify-center items-start flex-col border-1 w-[200px] h-[100px] absolute rounded-xl">
+                    <h3 class="sm:text-4xl font-black">500+</h3>
+                    <p class="sm:text-sm font-normal">Free Workout Videos</p>
+                </div>
+                <div class="layer_left flex justify-center items-center flex-row border-1 w-[200px] h-[100px] absolute rounded-xl gap-[15px]">
+                    <div class="circle w-[40px] h-[40px] rounded-full"></div>
+                    <div>
+                        <h3 class="sm:text-4xl font-black">350+</h3>
+                        <p class="sm:text-sm font-normal">Video tutorial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="main w-full">
+        <div class="habits lg:w-5xl w-full flex flex-col items-center gap-[60px]">
+            <div>
+                <h1 class="sm:text-5xl text-3xl font-black text-center">Change Your Habits</h1>
+                <p class="text-sm font-normal text-center">We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym.</p>
+            </div>
+            <div class="habits_list grid lg:grid-cols-4 gap-10 sm:grid-cols-2">
+                <div class="habits_item flex flex-col items-center gap-[15px]">
+                    <img class="rounded-full" src="./images/image 3.png" alt="photo">
+                    <div>
+                        <h4 class="text-lg font-semibold text-center">Movement</h4>
+                        <p class="font-normal text-sm text-center">We believe fitness should be accessible to everyone</p>
+                    </div>
+                </div>
+                <div class="habits_item flex flex-col items-center gap-[15px]">
+                    <img class="rounded-full" src="./images/image 2.png" alt="photo">
+                    <div>
+                        <h4 class="text-lg font-semibold text-center">Time</h4>
+                        <p class="font-normal text-sm text-center">We believe fitness should be accessible to everyone</p>
+                    </div>
+                </div>
+                <div class="habits_item flex flex-col items-center gap-[15px]">
+                    <img class="rounded-full" src="./images/image 4.png" alt="photo">
+                    <div>
+                        <h4 class="text-lg font-semibold text-center">Practice</h4>
+                        <p class="font-normal text-sm text-center">We believe fitness should be accessible to everyone</p>
+                    </div>
+                </div>
+                <div class="habits_item flex flex-col items-center gap-[15px]">
+                    <img class="rounded-full" src="./images/image 5.png" alt="photo">
+                    <div>
+                        <h4 class="text-lg font-semibold text-center">Weight Loss</h4>
+                        <p class="font-normal text-sm text-center">We believe fitness should be accessible to everyone</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="trainings lg:w-5xl w-full flex flex-col gap-[60px]">
+            <div>
+                <h1 class="sm:text-5xl text-3xl font-black">Trainings and Exercises</h1>
+                <p class="text-sm font-normal">We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym.</p>
+            </div>
+            <div class="trainings_list grid sm:grid-cols-3 gap-4 border-1 rounded-md border-white">
+                <img class="border-1 rounded-md border-white" src="./images/exercise1.jpg" alt="photo">
+                <img class="border-1 rounded-md border-white" src="./images/exercise2.png" alt="photo">
+                <img class="border-1 rounded-md border-white" src="./images/exercise3.png" alt="photo">
+                <img class="border-1 rounded-md border-white" src="./images/exercise4.png" alt="photo">
+                <img class="border-1 rounded-md border-white" src="./images/exercise5.jpg" alt="photo">
+                <img class="border-1 rounded-md border-white" src="./images/exercise6.jpg" alt="photo">
+            </div>
+        </div>
+        <div class="team lg:w-5xl w-full flex flex-col gap-[60px]">
+            <div>
+                <h1 class="sm:text-5xl text-3xl font-black text-center">Meet Our Team</h1>
+                <p class="text-sm font-normal text-center">We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym.</p>
+            </div>
+            <div class="team_list flex flex-wrap justify-center items-center gap-4 rounded-2xl w-full">
+                <img class="rounded-md w-60 h-72" src="./images/trainer2.png" alt="photo">
+                <img class="rounded-md w-60 h-72" src="./images/trainer1.png" alt="photo">
+                <img class="rounded-md w-60 h-72" src="./images/trainer3.png" alt="photo">
+                <img class="rounded-md w-60 h-72" src="./images/trainer4.png" alt="photo">
+                <img class="rounded-md w-60 h-72" src="./images/trainer5.png" alt="photo">
+                <img class="rounded-md w-60 h-72" src="./images/trainer6.png" alt="photo">
+            </div>
+        </div>
+    </section>
+    <footer class="flex flex-col">
+        <div class="footer lg:w-5xl sm:w-full flex lg:flex-row flex-col gap-6">
+            <div class="footer_left w-full">
+                <h1 class="text-7xl font-extrabold italic w-[40%]">Fitness</h1>
+                <p>We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym. With hundreds of professional workouts.</p>
+            </div>
+            <div class="footer_right w-full flex gap-4">
+                <div>
+                    <h2 class="text-3xl font-bold">Get Started</h2>
+                    <ul>
+                        <li><a href="#">Service</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Affiliate Program</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold">Get Started</h2>
+                    <ul>
+                        <li><a href="#">Service</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Affiliate Program</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center">All right reserved @Fitness</p>
+    </footer>
+</body>
+</html>
